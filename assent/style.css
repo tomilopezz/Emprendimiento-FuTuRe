@@ -1,0 +1,123 @@
+body{
+    display: block;
+}
+
+.carousel{
+    height: 600px;
+    width: 500px;
+}
+.d-block{
+    height: 500px;
+}
+.cont1{
+    display: flex;
+    justify-content: center;
+}
+
+.producto {
+    margin-bottom: 10px;
+}
+
+.formulario {
+    margin-top: 30px;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+
+.fila1{
+    display: flex;
+}
+
+
+.fila2{
+    margin-top: 100px;
+    display: flex;
+}
+
+.card{
+    margin-left: 30px;
+    height: 400px;
+    width: 300px;
+    border-radius: 10%;
+    background-color: #01313f;
+}
+
+.card-body{
+    height: 300px;
+    width: 300px;
+}
+
+.card-img-top{
+    height: 300px
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+
+.navbar-brand, 
+.navbar-nav .nav-link {
+    color: white !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: white !important;
+}
+
+.navbar{
+    background-color: #01313f;
+}
+
+.btn-outline-success {
+    color: #D3F0FC !important;
+    border-color: #D3F0FC !important;
+}
+
+.btn-outline-success:hover {
+    background-color: #D3F0FC !important; 
+    border-color: #D3F0FC !important;
+    color: black !important;
+}
+
+.btn-outline-primary {
+    color: #D3F0FC !important;
+    border-color: #D3F0FC !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: #D3F0FC !important; 
+    border-color: #D3F0FC !important;
+    color: black !important;
+}
+
+
+main{
+    background-color: #D3F0FC;
+}
+
+.carousel-caption {
+    background: rgba(255, 255, 255, 0.6); /* fondo blanco transparente */
+    border-radius: 10px; /* bordes redondeados */
+    padding: 2px 7px; /* espacio interno */
+    display: inline-block; /* ajusta el fondo al tamaño del texto */
+}
+
+.carousel-caption h5,
+.carousel-caption p {
+    color: #01313f !important; /* color del texto */
+    margin: 0; /* quita márgenes extra */
+}
+
+footer{
+    margin-top: 100px;
+    background-color: #01313f;
+}
+
+input, textarea {
+    display: block;
+    margin: 10px 0;
+    padding: 6px;
+    width: 300px;
+}

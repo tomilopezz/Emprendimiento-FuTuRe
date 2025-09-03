@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FuTuRe</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="assent/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    
+    
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">FuTuRe</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Contacto</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#">Servicio tecnico</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Marcas
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Apple</a></li>
+                    <li><a class="dropdown-item" href="#">Samsung</a></li>
+                    <li><a class="dropdown-item" href="#">Xiaomi</a></li>
+                    <li><a class="dropdown-item" href="#">Motorola</a></li>
+                </ul>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Buscar" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Buscar</button>
+            </form>
+            </div>
+        </div>
+
+        
+
+
+        <button onclick="carrito()" id="carrito" type="button" class="btn btn-outline-primary position-relative" >
+            🛒 Carrito
+            <span id="contador" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="display:none;">
+                0
+            </span>
+        </button>
+
+
+
+
+        </nav>
+    </header>
+
+
+
+
+
+
+
+
+
+    <main>
+
+
+
+
+        <div class="cont1">
+            <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+            <img src="imagenes/iPhone_16-removebg-preview.png" class="d-block w-100" alt="iPhone 16">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>iPhone 16</h5>
+                <p></p>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <img src="imagenes/iPhone_16_pro_max-removebg-preview.png" class="d-block w-100" alt="iPhone 16 pro max">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>iPhone 16 Pro Max</h5>
+                <p></p>
+            </div>
+            </div>
+            <div class="carousel-item">
+            <img src="imagenes/iPhone_16_pro-removebg-preview.png" class="d-block w-100" alt="iPhone 16 pro">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>iPhone 16 Pro</h5>
+                <p></p>
+            </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+        </div>
+        </div>
+
+
+        <div class="fila1">
+
+
+
+
+          <div id="producto">
+            <div class="card">
+              <img src="imagenes/iPhone_16-removebg-preview.png" class="card-img-top" alt="iPhone 16">
+                <div class="card-body">
+                  <h5 class="card-title">iPhone 16</h5>
+                  <p class="card-text">Descubre el nuevo iPhone 16, con un diseño elegante, mayor rendimiento gracias al chip A18 Bionic y una cámara mejorada con capacidades avanzadas de fotografía nocturna. Su pantalla OLED Super Retina XDR de última generación ofrece colores más vibrantes y un brillo excepcional. Potencia, eficiencia y estilo en la palma de tu mano.</p>
+                  <h5 class="card-precio">USD 1400</h5>
+                  <a onclick="agregarAlCarrito(1)" class="btn btn-primary">Agregar al carrito</a>
+                </div>
+            </div>
+          </div>
+          
+
+          
+          <div class="card">
+            <img src="imagenes/iPhone_16_pro-removebg-preview.png" class="card-img-top" alt="iPhone 16 pro">
+              <div class="card-body">
+                <h5 class="card-title">iPhone 16 Pro</h5>
+                <p class="card-text">El iPhone 16 Pro redefine el alto rendimiento con su potente chip A18 Pro, cuerpo de titanio ultrarresistente y cámara profesional de 48 MP con zoom óptico mejorado. Disfruta de una experiencia fluida en su pantalla ProMotion de 120 Hz y una batería de larga duración pensada para profesionales y entusiastas de la tecnología.</p>
+                <h5 class="card-precio">USD 1772</h5>
+                <a onclick="agregarAlCarrito(2)" class="btn btn-primary">Agregar al carrito</a>
+              </div>
+          </div>
+
+
+
+          
+          <div class="card">
+            <img src="imagenes/iPhone_16_pro_max-removebg-preview.png" class="card-img-top" alt="iPhone 16 pro max">
+              <div class="card-body">
+                <h5 class="card-title">iPhone 16 Pro Max</h5>
+                <p class="card-text">El iPhone 16 Pro Max es la máxima expresión de potencia y elegancia. Equipado con el chip A18 Pro, una pantalla Super Retina XDR de 6.9" con tecnología ProMotion y un sistema de cámaras profesionales con zoom óptico de hasta 6x. Batería de larga duración, diseño en titanio y el mejor rendimiento de Apple hasta ahora.</p>
+                <h5 class="card-precio">USD 1429</h5>
+                <a onclick="agregarAlCarrito(3)" class="btn btn-primary">Agregar al carrito</a>
+              </div>
+          </div>
+
+          <div class="card">
+            <img src="imagenes/iPhone_15-removebg-preview.png" class="card-img-top" alt="iPhone 15">
+              <div class="card-body">
+                <h5 class="card-title">iPhone 15</h5>
+                <p class="card-text">El iPhone 15 cuenta con una pantalla OLED Super Retina XDR de 6,1”, un potente chip A16 Bionic y una cámara principal de 48 MP que captura fotos y videos con gran detalle. Tiene batería de larga duración, diseño en aluminio y Ceramic Shield, y conectividad 5G para una experiencia rápida y confiable. Además, ofrece resistencia al agua.</p>
+                <h5 class="card-precio">USD 1280</h5>
+                <a onclick="agregarAlCarrito(4)" class="btn btn-primary">Agregar al carrito</a>
+              </div>
+          </div>
+
+        </div>
+
+
+
+
+        <div class="fila2">
+
+
+
+
+
+          <div class="card">
+            <img src="imagenes/Galaxy_A16_5G-removebg-preview.png" class="card-img-top" alt="Galaxy A16 ">
+              <div class="card-body">
+                <h5 class="card-title">Galaxy A16</h5>
+                <p class="card-text">El Samsung Galaxy A16 5G es un smartphone de gama media económica lanzado en 2024, pensado para quienes buscan conectividad 5G a bajo costo. Cuenta con una pantalla LCD de 6.5" HD+ a 90 Hz, un procesador MediaTek Dimensity 6100+, cámara principal de 50 MP, y una batería de 5.000 mAh con carga rápida de 15W.</p>
+                <h5 class="card-precio">USD 190</h5>
+                <a onclick="agregarAlCarrito(5)" class="btn btn-primary">Agregar al carrito</a>
+              </div>
+          </div>
+
+          
+          <div class="card">
+            <img src="imagenes/Airpods_Pro-removebg-preview.png" class="card-img-top" alt="Airpods Pro">
+              <div class="card-body">
+                <h5 class="card-title">Airpods Pro</h5>
+                <p class="card-text">Los AirPods Pro son auriculares inalámbricos de Apple de alta gama, diseñados para ofrecer una experiencia de sonido premium. Cuentan con cancelación activa de ruido, modo ambiente, ajuste cómodo con almohadillas de silicona y sonido espacial envolvente. Ofrecen control táctil y vienen con un estuche de carga inalámbrica.</p>
+                <h5 class="card-precio">USD 371</h5>
+                <a onclick="agregarAlCarrito(6)" class="btn btn-primary">Agregar al carrito</a>
+              </div>
+          </div>
+
+
+        </div>
+
+
+
+
+
+
+    </main>
+
+    <footer>
+        <h5>
+            <a href="https://www.instagram.com/future.technologics/?next=%2F" class="btn btn-primary">Instagram</a>
+        </h5>
+    </footer>
+
+
+</body>
+</html>
