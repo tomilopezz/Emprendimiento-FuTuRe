@@ -4,9 +4,9 @@ function carrito(){
 
 var listaProductos = [
     {"nombre":"iPhone 16", "precio": 1400},
-    {"nombre":"iPhone 16 Pro", "precio": 120},
-    {"nombre":"iPhone 16 Pro Max", "precio": 150},
-    {"nombre":"iPhone 15", "precio": 90},
+    {"nombre":"iPhone 16 Pro", "precio": 1772},
+    {"nombre":"iPhone 16 Pro Max", "precio": 1429},
+    {"nombre":"iPhone 15", "precio": 1280},
     {"nombre":"Samsung Galaxy A16 5G", "precio": 190},
     {"nombre":"AirPods Pro", "precio": 371}
 ]
@@ -31,3 +31,4 @@ function agregarAlCarrito(numero){
     localStorage.setItem("lista", JSON.stringify(listaCarrito));
     
 }
+

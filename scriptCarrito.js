@@ -8,3 +8,10 @@ function mostrarCarrito(){
         document.getElementById("carrito").innerHTML += Carritorec[i]["nombre"] + " Precio: $" + Carritorec[i]["precio"] + "<br>"
     }
 }
+
+function eliminar(){
+    
+    Carritorec = []
+    localStorage.clear()
+    mostrarCarrito()
+}
